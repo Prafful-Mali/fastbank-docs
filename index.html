@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="None">
+        
+        
+        <link rel="shortcut icon" href="img/favicon.ico">
+        <title>My Docs</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/fontawesome.min.css" rel="stylesheet">
+        <link href="css/brands.min.css" rel="stylesheet">
+        <link href="css/solid.min.css" rel="stylesheet">
+        <link href="css/v4-font-face.min.css" rel="stylesheet">
+        <link href="css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body class="homepage">
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href=".">My Docs</a>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#fastbank-api-multi-tenant-digital-banking-system" class="nav-link">FastBank API – Multi-Tenant Digital Banking System</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#project-overview" class="nav-link">Project Overview</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#technology-stack" class="nav-link">Technology Stack</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#roles-and-permissions" class="nav-link">Roles and Permissions</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#key-features" class="nav-link">Key Features</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#authentication" class="nav-link">Authentication</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#database-structure" class="nav-link">Database Structure</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link"></a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#background-tasks" class="nav-link">Background Tasks</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+            
+            <li class="nav-item" data-bs-level="1"><a href="#api-endpoints-reference" class="nav-link">API Endpoints Reference</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#base-url" class="nav-link">Base URL</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#authentication-endpoints" class="nav-link">Authentication Endpoints</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#user-management" class="nav-link">User Management</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#tenant-management" class="nav-link">Tenant Management</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#account-management" class="nav-link">Account Management</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#transaction-management" class="nav-link">Transaction Management</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#loan-management_1" class="nav-link">Loan Management</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#interest-rules_1" class="nav-link">Interest Rules</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#notification-management" class="nav-link">Notification Management</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#websocket-connection" class="nav-link">WebSocket Connection</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="fastbank-api-multi-tenant-digital-banking-system">FastBank API – Multi-Tenant Digital Banking System</h1>
+<h2 id="project-overview">Project Overview</h2>
+<p>FastBank is a comprehensive multi-tenant digital banking platform built with FastAPI. It enables users to manage bank accounts, perform secure transactions, apply for loans with automated EMI processing, and receive real-time notifications. The system features role-based access control, background task processing, and WebSocket support for live updates.</p>
+<h3 id="core-goals">Core Goals:</h3>
+<ul>
+<li><strong>Multi-Tenancy:</strong> Complete data isolation between organizations (tenants)</li>
+<li><strong>Account Management:</strong> Multiple account types with interest accrual</li>
+<li><strong>Loan System:</strong> Automated EMI deductions, advance repayments, and tenure recalculation</li>
+<li><strong>Real-time Updates:</strong> WebSocket notifications for transactions and loan updates</li>
+<li><strong>Background Processing:</strong> Celery-based monthly EMI and interest accrual tasks</li>
+<li><strong>Security:</strong> JWT authentication, role-based permissions, token blacklisting</li>
+</ul>
+<hr />
+<h2 id="technology-stack">Technology Stack</h2>
+<ul>
+<li><strong>Backend:</strong> FastAPI</li>
+<li><strong>Database:</strong> PostgreSQL with SQLAlchemy (async)</li>
+<li><strong>Language:</strong> Python 3.12</li>
+<li><strong>Authentication:</strong> JWT with Redis-based token blacklisting</li>
+<li><strong>Task Queue:</strong> Celery with Redis broker</li>
+<li><strong>Caching:</strong> Redis</li>
+<li><strong>WebSocket:</strong> Native FastAPI WebSocket support</li>
+<li><strong>Dependency Management:</strong> <code>uv</code></li>
+</ul>
+<hr />
+<h2 id="roles-and-permissions">Roles and Permissions</h2>
+<h3 id="1-super-admin">1. Super Admin</h3>
+<ul>
+<li>Manage all tenants (organizations)</li>
+<li>Create, update, or soft-delete any tenant</li>
+<li>Create admin users for tenants</li>
+<li>View all system data across tenants</li>
+<li><strong>Cannot</strong> access tenant-specific operations (accounts, loans, transactions)</li>
+</ul>
+<h3 id="2-admin-tenant-admin">2. Admin (Tenant Admin)</h3>
+<ul>
+<li><strong>User Management:</strong> Create and manage users within their tenant</li>
+<li><strong>Account Management:</strong> Create accounts for users, manage account types</li>
+<li><strong>Loan Management:</strong> Approve/reject loan applications, view all loans</li>
+<li><strong>Configuration:</strong> Manage account types, loan types, and interest rules</li>
+<li><strong>Visibility:</strong> View all resources within their tenant (including deleted ones)</li>
+<li>Receive notifications for loan applications and high-value transactions</li>
+</ul>
+<h3 id="3-user-regular-user">3. User (Regular User)</h3>
+<ul>
+<li><strong>Account Operations:</strong> View own accounts, balances, and transaction history</li>
+<li><strong>Transactions:</strong> Transfer funds, deposit cash</li>
+<li><strong>Loans:</strong> Apply for loans, make advance repayments, view loan status</li>
+<li><strong>Notifications:</strong> Receive real-time updates for transactions, EMIs, and loan decisions</li>
+<li><strong>Self-Service:</strong> Change password, view account details</li>
+<li>Can only access their own data within their tenant</li>
+</ul>
+<hr />
+<h2 id="key-features">Key Features</h2>
+<h3 id="multi-tenant-architecture">Multi-Tenant Architecture</h3>
+<ul>
+<li>Complete data isolation between tenants</li>
+<li>Each tenant has independent users, accounts, loans, and configurations</li>
+<li>Automatic tenant setup with default account types, loan types, and interest rules</li>
+</ul>
+<h3 id="account-system">Account System</h3>
+<ul>
+<li>Multiple account types (Savings, Current, etc.)</li>
+<li>Interest accrual based on configurable rules with balance slabs</li>
+<li>Monthly automated interest credit via Celery tasks</li>
+<li>Account balance stored in paisa (integer) for precision</li>
+</ul>
+<h3 id="loan-management">Loan Management</h3>
+<ul>
+<li>Configurable loan types (Personal, Vehicle, etc.)</li>
+<li>EMI calculation using standard amortization formula</li>
+<li><strong>Monthly Auto-Deduction:</strong> Celery task processes all approved loans on 1st of every month</li>
+<li><strong>Advance Repayments:</strong> Users can pay in advance, reducing tenure or principal</li>
+<li><strong>Tenure Recalculation:</strong> Automatic tenure adjustment after advance payments</li>
+<li><strong>Email Notifications:</strong> Sent on EMI failures due to insufficient funds</li>
+<li>Loan statuses: APPLIED → APPROVED/REJECTED → FORECLOSED</li>
+</ul>
+<h3 id="transaction-processing">Transaction Processing</h3>
+<ul>
+<li>Transfer between accounts (intra and inter-tenant)</li>
+<li>Cash deposits</li>
+<li>Transaction states: PENDING → SUCCESS/FAILED</li>
+<li>Automatic notifications for both sender and receiver</li>
+<li>High-value transaction alerts (₹1,00,000+) sent to admins</li>
+</ul>
+<h3 id="interest-rules">Interest Rules</h3>
+<ul>
+<li>Flexible interest configuration for accounts (balance-based slabs)</li>
+<li>Fixed interest rates for loan types</li>
+<li>Monthly interest accrual on 2nd of every month</li>
+<li>Separate rules for ACCOUNT and LOAN types</li>
+</ul>
+<h3 id="real-time-notifications">Real-time Notifications</h3>
+<ul>
+<li>WebSocket support for instant updates</li>
+<li>Persistent notification storage in database</li>
+<li>Notification types:</li>
+<li>Transaction success/failure</li>
+<li>Loan application, approval, rejection, disbursement</li>
+<li>High-value transaction alerts</li>
+<li>System alerts (EMI failures, insufficient funds)</li>
+</ul>
+<h3 id="background-tasks-celery">Background Tasks (Celery)</h3>
+<ul>
+<li><strong>Monthly EMI Processing:</strong> Runs on 1st of every month at midnight UTC</li>
+<li><strong>Monthly Interest Accrual:</strong> Runs on 2nd of every month at midnight UTC</li>
+<li>Email notifications for failed operations</li>
+</ul>
+<hr />
+<h2 id="authentication">Authentication</h2>
+<p>All authenticated endpoints require a JWT access token in the <code>Authorization</code> header:</p>
+<pre><code>Authorization: Bearer &lt;access_token&gt;
+</code></pre>
+<hr />
+<h2 id="database-structure">Database Structure</h2>
+<p>The system uses PostgreSQL with the following core entities:</p>
+<h3 id="core-tables">Core Tables</h3>
+<ul>
+<li><strong>tenants:</strong> Organization/company records</li>
+<li><strong>users:</strong> User accounts with role-based access</li>
+<li><strong>user_identities:</strong> KYC information (PAN, phone, address)</li>
+</ul>
+<h3 id="banking-tables">Banking Tables</h3>
+<ul>
+<li><strong>accounts:</strong> Bank accounts with balance tracking</li>
+<li><strong>account_types:</strong> Configurable account categories</li>
+<li><strong>transactions:</strong> All financial transactions</li>
+<li><strong>loans:</strong> Loan applications and records</li>
+<li><strong>loan_types:</strong> Loan categories</li>
+<li><strong>loan_repayments:</strong> EMI and advance payment records</li>
+<li><strong>interest_rules:</strong> Interest configuration for accounts and loans</li>
+</ul>
+<h3 id="notification">Notification</h3>
+<ul>
+<li><strong>notifications:</strong> Persistent notification storage</li>
+</ul>
+<h3 id="key-relationships">Key Relationships</h3>
+<ul>
+<li>Users belong to Tenants (1:N)</li>
+<li>Accounts belong to Users and Account Types (N:1, N:1)</li>
+<li>Loans belong to Users and Accounts (N:1, N:1)</li>
+<li>Transactions belong to Accounts (N:1)</li>
+<li>Interest Rules belong to Account Types or Loan Types (N:1)</li>
+</ul>
+<h2 id="_1"><img alt="database" src="images/image.png" /></h2>
+<hr />
+<h2 id="background-tasks">Background Tasks</h2>
+<h3 id="celery-beat-schedule">Celery Beat Schedule</h3>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Schedule</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>process_monthly_emi_deductions</code></td>
+<td>1st of month, 00:00 UTC</td>
+<td>Deduct EMI from all approved loans</td>
+</tr>
+<tr>
+<td><code>process_monthly_interest_accrual</code></td>
+<td>2nd of month, 00:00 UTC</td>
+<td>Credit interest to eligible accounts</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="api-endpoints-reference">API Endpoints Reference</h1>
+<h2 id="base-url">Base URL</h2>
+<pre><code>http://localhost:8000/
+</code></pre>
+<hr />
+<h2 id="authentication-endpoints">Authentication Endpoints</h2>
+<h3 id="user-authentication">User Authentication</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST</td>
+<td><code>auth/login</code></td>
+<td>Public</td>
+<td>Login with email and password</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>auth/refresh</code></td>
+<td>Public</td>
+<td>Refresh access token using refresh token</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>auth/logout</code></td>
+<td>Authenticated</td>
+<td>Logout and blacklist tokens</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>auth/verify-email?token={token}</code></td>
+<td>Public</td>
+<td>Verify email address</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>auth/forgot-password</code></td>
+<td>Public</td>
+<td>Request password reset email</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>auth/reset-password</code></td>
+<td>Public</td>
+<td>Reset password with token</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>auth/resend-verification</code></td>
+<td>Public</td>
+<td>Resend verification email</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="user-management">User Management</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>users/</code></td>
+<td>Admin, Super Admin</td>
+<td>List all users (filtered by tenant for Admin)</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>users/</code></td>
+<td>Admin, Super Admin</td>
+<td>Create a new user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>users/{id}</code></td>
+<td>User (own), Admin, Super Admin</td>
+<td>Retrieve user details</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>users/{id}</code></td>
+<td>Admin, Super Admin</td>
+<td>Update user details</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>users/{id}</code></td>
+<td>Admin, Super Admin</td>
+<td>Soft delete a user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>users/change-password</code></td>
+<td>Authenticated</td>
+<td>Change own password</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="tenant-management">Tenant Management</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>tenants/</code></td>
+<td>Super Admin</td>
+<td>List all tenants</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>tenants/</code></td>
+<td>Super Admin</td>
+<td>Create a new tenant</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>tenants/{id}</code></td>
+<td>Super Admin</td>
+<td>Retrieve tenant details</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>tenants/{id}</code></td>
+<td>Super Admin</td>
+<td>Update tenant or restore deleted tenant</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>tenants/{id}</code></td>
+<td>Super Admin</td>
+<td>Soft delete tenant</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="account-management">Account Management</h2>
+<h3 id="accounts">Accounts</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>accounts/</code></td>
+<td>Admin</td>
+<td>List all accounts in tenant</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>accounts/</code></td>
+<td>Admin</td>
+<td>Create a new account for a user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>accounts/me</code></td>
+<td>User</td>
+<td>Get current user's accounts</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>accounts/{id}</code></td>
+<td>Admin</td>
+<td>Retrieve account details</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>accounts/{id}</code></td>
+<td>Admin</td>
+<td>Update account (activate/deactivate)</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>accounts/{id}</code></td>
+<td>Admin</td>
+<td>Soft delete account (requires zero balance)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="account-types">Account Types</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>account-types/</code></td>
+<td>User, Admin</td>
+<td>List all account types</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>account-types/</code></td>
+<td>Admin</td>
+<td>Create a new account type</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>account-types/{id}</code></td>
+<td>User, Admin</td>
+<td>Get account type with interest rules</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>account-types/{id}</code></td>
+<td>Admin</td>
+<td>Update account type</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>account-types/{id}</code></td>
+<td>Admin</td>
+<td>Delete account type (if not in use)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="transaction-management">Transaction Management</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST</td>
+<td><code>transactions/transfer</code></td>
+<td>User</td>
+<td>Transfer funds between accounts</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>transactions/deposit</code></td>
+<td>User</td>
+<td>Deposit cash into account</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>transactions/</code></td>
+<td>User, Admin</td>
+<td>List transactions (own for User, all for Admin)</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>transactions/{id}</code></td>
+<td>User, Admin</td>
+<td>Get transaction details with counterparty info</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="loan-management_1">Loan Management</h2>
+<h3 id="loans">Loans</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>loans/</code></td>
+<td>Admin</td>
+<td>List all loans with status filter</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>loans/</code></td>
+<td>User</td>
+<td>Apply for a new loan</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>loans/me</code></td>
+<td>User</td>
+<td>Get current user's loans</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>loans/{id}</code></td>
+<td>Admin</td>
+<td>Retrieve loan details</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>loans/{id}/decision</code></td>
+<td>Admin</td>
+<td>Approve or reject loan application</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>loans/{id}</code></td>
+<td>Admin</td>
+<td>Soft delete loan (APPLIED/REJECTED only)</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>loans/{id}/advance-repayment</code></td>
+<td>User</td>
+<td>Make advance loan repayment</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>loans/{id}/repayments</code></td>
+<td>Admin</td>
+<td>List loan repayment history</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>loans/{id}/repayments/{repayment_id}</code></td>
+<td>Admin</td>
+<td>Get repayment details</td>
+</tr>
+</tbody>
+</table>
+<h3 id="loan-types">Loan Types</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>loan-types/</code></td>
+<td>User, Admin</td>
+<td>List all loan types</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>loan-types/</code></td>
+<td>Admin</td>
+<td>Create a new loan type</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>loan-types/{id}</code></td>
+<td>User, Admin</td>
+<td>Get loan type with interest rate</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>loan-types/{id}</code></td>
+<td>Admin</td>
+<td>Update loan type</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>loan-types/{id}</code></td>
+<td>Admin</td>
+<td>Delete loan type (if not in use)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="interest-rules_1">Interest Rules</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>interest-rules/</code></td>
+<td>User, Admin</td>
+<td>List all interest rules</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>interest-rules/</code></td>
+<td>Admin</td>
+<td>Create a new interest rule</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>interest-rules/{id}</code></td>
+<td>User, Admin</td>
+<td>Get interest rule details</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>interest-rules/{id}</code></td>
+<td>Admin</td>
+<td>Update interest rate</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>interest-rules/{id}</code></td>
+<td>Admin</td>
+<td>Delete interest rule</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="notification-management">Notification Management</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>notifications/</code></td>
+<td>Authenticated</td>
+<td>List notifications (with pagination)</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>notifications/unread-count</code></td>
+<td>Authenticated</td>
+<td>Get unread notification count</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td><code>notifications/{id}/read</code></td>
+<td>Authenticated</td>
+<td>Mark notification as read</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>notifications/mark-all-read</code></td>
+<td>Authenticated</td>
+<td>Mark all notifications as read</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>notifications/{id}</code></td>
+<td>Authenticated</td>
+<td>Delete notification</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="websocket-connection">WebSocket Connection</h2>
+<table>
+<thead>
+<tr>
+<th>Endpoint</th>
+<th>Access</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>WS /ws?token={jwt_token}</code></td>
+<td>Authenticated</td>
+<td>Connect for real-time notifications</td>
+</tr>
+</tbody>
+</table></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = ".",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="js/base.js"></script>
+        <script src="search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2026-02-17 19:02:45.158260+00:00
+-->
